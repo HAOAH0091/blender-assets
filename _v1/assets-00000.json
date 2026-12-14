@@ -7721,7 +7721,7 @@
         "自研节点/trailsFX_V5.0.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.0"
       },
       "thumbnail": {
         "url": "%E8%87%AA%E7%A0%94%E8%8A%82%E7%82%B9/trailsFX_V5.0_thumbnails/Nodetree/trails_fx.webp",
@@ -9397,7 +9397,7 @@
         "自研节点/trailsFX_V5.0.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.0"
       },
       "thumbnail": {
         "url": "%E8%87%AA%E7%A0%94%E8%8A%82%E7%82%B9/trailsFX_V5.0_thumbnails/Object/trails_fx.webp",
