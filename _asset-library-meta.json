@@ -2,7 +2,7 @@
   "api_versions": {
     "v1": {
       "url": "_v1/asset-index.json",
-      "hash": "SHA256:7c4dfda1d85e6f945bc5fb384e0d1af11acfadeb867248c76736c57ab525dfc6"
+      "hash": "SHA256:32e3bc7765881755600c70d1abcd174144072e53514d8f31e45a9bf4b2448a78"
     }
   },
   "name": "好柒实用工具资产库",
